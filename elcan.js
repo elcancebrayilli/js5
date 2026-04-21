@@ -1,5 +1,5 @@
 let a = prompt("nece yasiniz var?")
-if (a => 18){
+if (a >= 18){
     console.log("icaze verildi");
     
 }
